@@ -24,3 +24,39 @@
 ## helm卸载：
 
      $ helm reset -f
+
+## 调试 chart
+
+     $ helm lint 和 $ helm install --dry-run --debug <chart_dir>
+
+     $ helm lint 会检测 chart 的语法，报告错误以及给出建议。
+
+## 部署到k8s
+
+     $ helm install -n <name> -f <yaml> <chart_dir> --namespace <namespace> --set <value>
+
+## 更新release
+
+     $ helm upgrade <name> -f <yaml> --set <value>
+
+## 彻底删除部署的release
+
+     $ helm delete --purge <release_name>
+
+## 版本回滚
+
+     $ helm rollback --debug mysql <version_number>
+
+## 打包分享
+
+     $ helm package
+
+## 设置helm命令自动补全
+
+     为了方便helm命令的使用，helm提供了自动补全功能，如果使用zsh请执行：
+
+     $ source <(helm completion zsh)
+     
+     如果使用bash请执行：
+
+     $ source <(helm completion bash)
