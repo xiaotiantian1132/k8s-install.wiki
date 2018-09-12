@@ -25,6 +25,8 @@
 
      $ helm reset -f
 
+# helm部署&基本命令：
+
 ## 调试 chart
 
      $ helm lint 和 $ helm install --dry-run --debug <chart_dir>
