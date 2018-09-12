@@ -21,7 +21,7 @@
 ## 为tiller设置serviceAccount：
      $ kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec":{"serviceAccount":"tiller"}}}}'
 
-## helm卸载：
+# helm卸载：
 
      $ helm reset -f
 
