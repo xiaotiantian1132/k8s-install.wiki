@@ -63,7 +63,7 @@
 
 创建master节点
 
-    kubeadm init --config kubeadm.yaml
+    kubeadm init --config [kubeadm.yaml](kubeadm.yaml)kubeadm.yaml
 
 配置CNI网络
 
