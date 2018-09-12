@@ -23,4 +23,4 @@
 
 ## helm卸载：
 
-     $ helm reset
+     $ helm reset -f
