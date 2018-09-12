@@ -2,7 +2,7 @@
 
 ## client：
 
-     1：Download your [desired version](https://github.com/kubernetes/helm/releases)
+     1：Download your desired version (下载地址：https://github.com/kubernetes/helm/releases)
      2：Unpack it (tar -zxvf helm-v2.10.0-linux-amd64.tgz)
      3：Find the helm binary in the unpacked directory, and move it to its desired destination (mv linux-amd64/helm /usr/local/bin/helm)
      
