@@ -1,3 +1,4 @@
+```
 apiVersion: kubeadm.k8s.io/v1alpha1
 kind: MasterConfiguration
 api:
@@ -8,3 +9,4 @@ apiServerCertSANs:
   - k8s.jsxsdm.com
 imageRepository: registry.cn-hangzhou.aliyuncs.com/google_containers
 kubernetesVersion: 1.11.2
+```
