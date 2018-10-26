@@ -40,6 +40,6 @@
 
      $ kubectl uncordon $NODE
 
-# 升级完成后 从任意位置运行以下命令来验证所有节点是否都可用
+## 升级完成后 从任意位置运行以下命令来验证所有节点是否都可用
 
      $ kubectl get nodes  该STATUS列应显示Ready所有节点，并且应更新版本号
