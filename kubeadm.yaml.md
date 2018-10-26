@@ -1,5 +1,5 @@
 ```
-apiVersion: kubeadm.k8s.io/v1alpha2
+apiVersion: kubeadm.k8s.io/v1alpha3
 kind: MasterConfiguration
 api:
   advertiseAddress: 0.0.0.0
