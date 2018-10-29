@@ -21,6 +21,15 @@
 ## 为tiller设置serviceAccount：
      $ kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec":{"serviceAccount":"tiller"}}}}'
 
+# helm 更新
+
+## client
+
+     $ 下载最新版本 同第一步操作替换
+
+## tiller
+     $ helm init --upgrade --tiller-image registry.cn-hangzhou.aliyuncs.com/google_containers/tiller:v2.11.0 --stable-repo-url https://kubernetes.oss-cn-hangzhou.aliyuncs.com/charts
+
 # helm卸载：
 
      $ helm reset -f
